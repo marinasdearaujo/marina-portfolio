@@ -57,6 +57,13 @@ td{color:var(--soft)}
 .checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:0;padding:0;list-style:none}
 .checks li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--soft);font-size:15px}
 .checks li strong{display:block;color:var(--ink);margin-bottom:2px}
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.shots figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.shots img{width:100%;height:auto;display:block;border-bottom:1px solid var(--line)}
+.shots figcaption{padding:12px 16px;color:var(--soft);font-size:14.5px}
+.shots figcaption strong{display:block;color:var(--ink)}
+.shots figure.wide{grid-column:1/-1}
+@media(max-width:720px){.shots{grid-template-columns:minmax(0,1fr)}}
 footer{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--soft);font-size:14px;border-top:1px solid var(--line);padding-top:18px}
 footer a{color:var(--acc)}
 @media (max-width:760px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}.grid2,.checks,.br{grid-template-columns:1fr}.ev{grid-template-columns:72px minmax(0,1fr)}.hero{padding:28px 22px}}
@@ -134,12 +141,24 @@ footer a{color:var(--acc)}
 <tr><td>Cold email · campaign 1</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td>·</td><td>scale / hold / kill</td></tr></table></div>
 <p class="note">Under the table: where leads dropped this week, the one change I'm making next, and what I need from you.</p></section>
 
-<section><div class="head"><div class="eye">08 · Before anything goes live</div><h2>What I test, every time</h2><p>Each of these broke on a real account once. Now they're on the launch checklist.</p></div>
+<section><div class="head"><div class="eye">08 · Running now</div><h2>Current builds</h2><p>From the GoHighLevel account I check every week for a US marketing agency: giveaway funnels for family entertainment venues, one folder per client. Client names are blurred.</p></div>
+<div class="shots">
+<figure class="wide"><img src="img/ghl-now-buildup.jpg" alt="GoHighLevel workflow: tag trigger, waits until fixed dates at 10:00 AM ET (7:00 AM PT), countdown emails" loading="lazy"><figcaption><strong>Build-up sequence on fixed dates</strong>Each send waits for a calendar date and hour in the client's time zone, so every entrant gets the countdown on the same day, whenever they entered.</figcaption></figure>
+<figure><img src="img/ghl-now-entry.jpg" alt="GoHighLevel workflow: survey submitted, add contact tag, entry confirmation email" loading="lazy"><figcaption><strong>Entry: form, tag, confirmation</strong>The tag starts the rest of the round, so the test entry checks it first.</figcaption></figure>
+<figure><img src="img/ghl-now-folders.jpg" alt="GoHighLevel workflows list with one folder per client" loading="lazy"><figcaption><strong>One folder per client</strong>Inside each one, workflows numbered 1.0 entry, 2.0 build-up, 3.0 non-winners, 4.0 winner, so anyone on the team finds the right step.</figcaption></figure>
+<figure><img src="img/ghl-now-data.jpg" alt="GoHighLevel data tracking workflows: email opened, clicked, bounced, each writes a tag and a date" loading="lazy"><figcaption><strong>Engagement written on the contact</strong>Opened, clicked, bounced, unsubscribed and SMS reply each write a tag and a date, so segments and reports don't depend on the email tool.</figcaption></figure>
+<figure><img src="img/ghl-now-fields.jpg" alt="GoHighLevel custom fields organized in folders, including last SMS reply and UTM fields" loading="lazy"><figcaption><strong>Custom fields in folders</strong>Last-touch dates and UTMs on every contact, which is how an entry gets tied back to the ad that brought it.</figcaption></figure>
+</div></section>
+
+<section><div class="head"><div class="eye">09 · Before anything goes live</div><h2>What I test, every time</h2><p>Each of these broke on a real account once. Now they're on the launch checklist.</p></div>
 <ul class="checks">
 <li><strong>A fake lead through the whole path</strong>From the ad form to the rep's alert, the emails and the pipeline, before a cent is spent.</li>
 <li><strong>Phone numbers with the country code</strong>Without it, the rep's dialer can't call anyone, and nothing shows an error.</li>
 <li><strong>The Meta connection, weekly</strong>When the connection token expires, leads stop arriving quietly. A weekly check and a test lead after any change.</li>
 <li><strong>Texting is registered</strong>US texts from GHL need A2P 10DLC registration and an opt-in on the form. Without it, messages get blocked quietly.</li>
+<li><strong>Waits on fixed dates, in the client's time zone</strong>A sequence built as "2 days after entry" sends the countdown on the wrong days. Timing is the first thing I open.</li>
+<li><strong>Every message of the round approved</strong>Texts and emails go to the client in one approval doc. Once, the emails were missing and I caught it three days before the first send.</li>
+<li><strong>Emails on phone and desktop</strong>An email can look fine in the builder and break in Outlook. I open it on both and scan any QR code before calling it tested.</li>
 <li><strong>Every branch, with test contacts</strong>One that opens, one that doesn't, one that books: each should end in the right place, with the right tags.</li>
 </ul></section>
 
