@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Full Calendar: free class for clinic owners</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Webinar registration page concept for a high-ticket coach, with a live countdown and a short application for a call.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--b:#1f3fd6;--b2:#142a99;--y:#ffc93c;--ink:#0f1637;--w:#fff;--mute:#4c5478}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--w);color:var(--ink);font:18px/1.55 "Instrument Sans",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}h1,h2,h3,p,ul{margin:0;padding:0}
+h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.04;letter-spacing:.002em;text-wrap:balance}h2{font-size:clamp(36px,5.6vw,74px)}
+.in{max-width:1200px;margin:auto;padding-inline:max(20px,4vw)}
+.cc{background:var(--ink);color:#c5cbe6;font-size:13px;text-align:center;padding:7px 12px}.cc a{color:#fff}
+.hero{background:var(--y)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end}
+.hero .t{padding-block:clamp(26px,4vw,60px) clamp(32px,5vw,72px)}
+.logo{font-weight:700;font-size:18px;margin-bottom:clamp(20px,2.4vw,34px)}
+h1{font-size:clamp(44px,5.3vw,80px);color:var(--b2)}
+.hero p{font-size:clamp(18px,1.6vw,21px);margin:20px 0 24px;max-width:44ch}
+.hero .ph{align-self:stretch;position:relative;min-height:420px;margin-right:calc(-1*max(4vw,(100vw - 1200px)/2 + 4vw))}.hero .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%}
+.when{display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center;margin-bottom:22px}.when b{font-size:20px}
+.cd{display:flex;gap:16px;font-variant-numeric:tabular-nums}.cd span{font-size:14px}.cd strong{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:34px;line-height:1;color:var(--b2)}
+form.reg{display:flex;flex-wrap:wrap;gap:8px;max-width:600px}
+input{font:17px "Instrument Sans",Arial;padding:15px;border:2px solid var(--ink);border-radius:4px;background:#fff;color:var(--ink);flex:1 1 200px}
+.btn{display:inline-block;background:var(--b);color:#fff;font:700 18px "Instrument Sans",Arial;text-decoration:none;border:0;border-radius:4px;padding:17px 26px;cursor:pointer;text-align:center}.btn:hover{background:var(--b2)}
+.reg .btn{flex:1 1 100%}.msg{font-size:15.5px;margin-top:10px;min-height:1.5em}
+:focus-visible{outline:3px solid #000!important;outline-offset:3px}
+.learn{background:var(--b);color:#fff}.learn .in{padding-block:clamp(56px,8vw,116px)}
+.learn ul{list-style:none;margin-top:34px}.learn li{display:grid;grid-template-columns:150px minmax(0,1fr) minmax(0,1.1fr);gap:8px 32px;border-top:2px solid #6d83ea;padding:22px 0;align-items:baseline}.learn li span{color:var(--y);font-weight:700}.learn li b{font-size:clamp(22px,2.4vw,30px);line-height:1.15;font-weight:600}.learn li p{color:#dbe1ff}
+.host{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.host img{width:100%;height:100%;min-height:380px;object-fit:cover}.host div{padding:clamp(40px,7vw,104px) max(20px,5vw);align-self:center}.host p{margin-top:16px;max-width:46ch}
+.fit{background:#e9edff}.fit .in{padding-block:clamp(56px,8vw,110px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(26px,6vw,90px);align-items:start}.fit p{margin-top:16px;max-width:44ch}
+.app{background:#fff;border-radius:8px;padding:clamp(22px,3vw,38px)}.app fieldset{border:0;padding:0;margin:0 0 22px}.app legend{font-weight:700;font-size:19px;padding:0;margin-bottom:10px}
+.o{display:flex;flex-wrap:wrap;gap:8px}.o label{cursor:pointer}.o input{position:absolute;opacity:0;width:1px;height:1px}.o span{display:block;border:2px solid #c3ccf5;border-radius:4px;padding:11px 15px;font-weight:600;min-height:46px}.o input:checked+span{background:var(--b);border-color:var(--b);color:#fff}.o input:focus-visible+span{outline:3px solid #000;outline-offset:2px}
+.app .btn{width:100%}#res{margin-top:14px;font-weight:600}
+.end{background:var(--y);color:var(--b2)}.end .in{padding-block:clamp(48px,7vw,92px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+footer{background:var(--ink);color:#aab2d6;font-size:14.5px}footer .in{padding-block:26px 92px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.stick{display:none}
+@media(max-width:840px){.hero .in,.host,.fit .in{grid-template-columns:minmax(0,1fr)}.hero .ph{min-height:0;aspect-ratio:1;margin-inline:calc(-1*max(20px,4vw))!important}.hero .t{padding-bottom:0}.learn li{grid-template-columns:minmax(0,1fr)}
+.stick{display:block;position:fixed;inset:auto 0 0;background:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 -6px 24px rgba(15,22,55,.2);transform:translateY(110%);transition:transform .25s}.stick.on{transform:none}.stick .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="cc">Portfolio concept by <a href="../../pages.html">Marina Scheffer</a>. The coach and the program are fictional.</div>
+<section class="hero"><div class="in"><div class="t"><div class="logo">Free live class with Renata Osei</div><h1>Fill the empty hours in your clinic without another discount</h1>
+<p>One hour for owners of physio, dental and skin clinics. You'll leave with a follow-up plan for the patients who already know you.</p>
+<div class="when"><b id="date"></b><div class="cd" id="cd" role="timer" aria-label="Time until the class"></div></div>
+<form class="reg" id="reg" novalidate><input id="nm" autocomplete="given-name" placeholder="First name" aria-label="First name"><input id="em" type="email" autocomplete="email" placeholder="Email" aria-label="Email"><button class="btn">Save my seat</button></form><p class="msg" id="msg" role="status">The replay goes out the next day to everyone who registers.</p></div>
+<div class="ph"><img src="img/coach.jpg" alt="Coach in a cobalt blazer against a yellow wall" fetchpriority="high"></div></div></section>
+
+<section class="learn"><div class="in"><h2>What we'll do in the hour</h2><ul>
+<li><span>First 15 min</span><b>Find the hours you're losing</b><p>You count last month's gaps with me, using your own calendar.</p></li>
+<li><span>Next 25 min</span><b>Write three messages</b><p>One for people who cancelled, one for people who never came back and one for people who only asked the price.</p></li>
+<li><span>Last 20 min</span><b>Questions</b><p>Bring your numbers. I also explain how the 12-week program works, for those who want help doing it.</p></li></ul></div></section>
+
+<section class="host"><img src="img/workshop.jpg" alt="Clinic owners working together at a table" loading="lazy"><div><h2>Small groups, real calendars</h2><p>The program takes 10 clinics at a time. Each week you change one thing in your clinic and we look at the calendar together the week after.</p><p>If you want to know whether it fits before the class, answer the three questions below.</p></div></section>
+
+<section class="fit" id="fit"><div class="in"><div><h2>Would the program fit your clinic?</h2><p>Three questions. If it isn't the right moment, you'll know now and save us both a call.</p></div>
+<form class="app" id="app"><fieldset><legend>Are you the owner?</legend><div class="o" data-n="own"></div></fieldset><fieldset><legend>How many people treat patients?</legend><div class="o" data-n="team"></div></fieldset><fieldset><legend>How full was last month?</legend><div class="o" data-n="full"></div></fieldset><button class="btn">See if it fits</button><p id="res" role="status"></p></form></div></section>
+
+<section class="end"><div class="in"><h2>Bring your calendar</h2><a class="btn" href="#reg">Save my seat</a></div></section>
+<footer><div class="in"><span>The Full Calendar (sample program)</span><span>Design, copy and build: Marina Scheffer</span></div></footer>
+<div class="stick" id="stick"><a class="btn" href="#reg">Save my seat</a></div>
+<script>{
+const $=i=>document.getElementById(i);
+let t=new Date();t.setHours(19,0,0,0);t.setDate(t.getDate()+((2-t.getDay()+7)%7));if(t<=new Date())t.setDate(t.getDate()+7);
+$('date').textContent=t.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'})+', 7 PM';
+function tick(){let s=Math.max(0,Math.floor((t-new Date())/1000));$('cd').innerHTML=[['days',86400],['hours',3600],['min',60],['sec',1]].map(([n,u])=>{const v=Math.floor(s/u);s-=v*u;return'<span><strong>'+String(v).padStart(2,'0')+'</strong>'+n+'</span>'}).join('')}
+tick();setInterval(tick,1000);
+$('reg').onsubmit=e=>{e.preventDefault();const n=$('nm').value.trim();if(!n){$('msg').textContent='Please add your first name.';$('nm').focus();return}if(!/^\S+@\S+\.\S+$/.test($('em').value)){$('msg').textContent='Please enter a valid email.';$('em').focus();return}
+ $('msg').textContent='You\'re in, '+n+'. On a live page the calendar invite and reminders go out now. This is a concept, so nothing was sent.'};
+const O={own:['Yes','I\'m a partner','No'],team:['Just me','2 to 5','6 or more'],full:['Under half','Half to 80%','Over 80%']};
+document.querySelectorAll('.o').forEach(d=>{const n=d.dataset.n;d.innerHTML=O[n].map((x,i)=>'<label><input type="radio" name="'+n+'" value="'+i+'"><span>'+x+'</span></label>').join('')});
+$('app').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),v=k=>f.get(k);
+ if(['own','team','full'].some(k=>v(k)===null)){$('res').textContent='Please answer all three.';return}
+ $('res').textContent=v('own')==='2'?'The program needs the owner in the room. Invite them to the free class first.':v('full')==='2'?'You\'re already close to full, so come to the free class and keep the money.':v('team')==='0'?'Start with the free class. The program works better once there are two or more of you.':'It looks like a fit. On a live page, the call calendar opens here.'};
+{const u=()=>{const r=document.getElementById('reg').getBoundingClientRect();document.getElementById('stick').classList.toggle('on',r.bottom<0)};addEventListener('scroll',u,{passive:true});u()}
+}</script></body></html>

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarn Roofing: free roof inspection</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Landing page concept for a roofing company: a three-step inspection request with a phone-first layout.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16211f;--pine:#12352f;--pine2:#0c2622;--hi:#ff6b2c;--hi2:#d94f14;--sky:#dfe9ea;--paper:#fff;--mute:#51605d;--line:#cfdad9}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Archivo,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-stretch:88%;font-weight:850;line-height:1;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,54px)}
+.in{max-width:1200px;margin:auto;padding-inline:max(20px,4vw)}
+.cc{background:#000;color:#c9d2d0;font-size:13px;text-align:center;padding:7px 12px}
+.cc a{color:#fff}
+.top{position:absolute;inset:auto 0 auto;z-index:3;color:#fff}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px}
+.logo{font-stretch:115%;font-weight:900;font-size:22px;display:flex;align-items:center;gap:10px}
+.logo svg{width:34px}
+.call{white-space:nowrap;color:#fff;text-decoration:none;font-weight:750;border:2px solid #fff;border-radius:6px;padding:10px 16px}
+.hero{position:relative;color:#fff;background:var(--pine2)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,26,23,.84),rgba(8,26,23,.5) 42%,rgba(8,26,23,0) 66%)}
+.hero .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(24px,3.4vw,44px);padding-block:clamp(104px,9.5vw,136px) clamp(24px,3vw,40px)}.hero h1{max-width:12ch}
+h1{font-size:clamp(42px,6.6vw,84px)}
+.lead{font-size:clamp(18px,1.7vw,21px);max-width:34ch;margin-top:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:26px;font-weight:650;list-style:none}
+.facts li::before{content:"";display:inline-block;width:9px;height:9px;background:var(--hi);margin-right:9px;transform:rotate(45deg)}
+form{background:#fff;color:var(--ink);border-radius:10px;padding:24px;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+form h2{font-size:27px;margin-bottom:4px}
+.bar{height:6px;background:var(--sky);border-radius:9px;margin:14px 0 18px;overflow:hidden}.bar i{display:block;height:100%;width:33%;background:var(--hi);transition:width .3s}
+fieldset{border:0;margin:0;padding:0}legend{font-weight:750;font-size:18px;margin-bottom:12px;padding:0}
+.opts{display:grid;gap:8px}
+.opts button{font:650 16px Archivo,Arial;text-align:left;background:#fff;border:2px solid var(--line);border-radius:7px;padding:13px 14px;color:var(--ink);cursor:pointer;min-height:48px}
+.opts button:hover{border-color:var(--pine);background:#f3f8f7}
+label{display:block;font-weight:650;font-size:15px;margin-bottom:12px}
+input{width:100%;font:17px Archivo,Arial;padding:13px;border:2px solid var(--line);border-radius:7px;margin-top:5px}
+.btn{display:block;width:100%;text-align:center;background:var(--hi);color:#1c0a02;font:800 18px Archivo,Arial;border:0;border-radius:7px;padding:16px;cursor:pointer;text-decoration:none}
+.btn:hover{background:#ff7f47}
+.back{background:none;border:0;font:600 14px Archivo;color:var(--mute);text-decoration:underline;padding:12px 0 0;cursor:pointer}
+.fine{font-size:13.5px;color:var(--mute);margin-top:12px}
+:focus-visible{outline:3px solid #1d7ef0;outline-offset:2px}
+.dmg{background:var(--sky)}
+.dmg .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center;padding-block:clamp(56px,8vw,110px)}
+.pin{position:relative}.pin img{border-radius:10px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.dmg ul{list-style:none;margin-top:26px;display:grid;gap:18px}
+.dmg li b{display:block;font-size:20px}
+.dmg li{border-top:2px solid var(--pine);padding-top:12px;color:var(--mute)}.dmg li b{color:var(--ink)}
+.steps{background:var(--pine);color:#fff}
+.steps .in{padding-block:clamp(56px,8vw,110px)}
+.steps ol{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:40px}
+.steps li b{display:block;font-size:clamp(26px,2.8vw,36px);font-stretch:88%;font-weight:850;line-height:1.05;color:var(--hi);margin-bottom:10px}
+.steps li{color:#d3e0dd}
+.done{position:relative}.done img{width:100%;height:clamp(320px,46vw,620px);object-fit:cover;object-position:50% 40%}
+.cost .in{padding-block:clamp(56px,8vw,110px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,6vw,90px)}
+.cost p{color:var(--mute);margin-top:16px;max-width:40ch}
+details{border-top:2px solid var(--ink);padding:16px 0}details:last-child{border-bottom:2px solid var(--ink)}
+summary{font-weight:750;font-size:19px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:26px;line-height:1;color:var(--hi2)}details[open] summary::after{content:"–"}
+details p{margin-top:10px;max-width:60ch}
+.end{background:var(--hi);color:#1c0a02}
+.end .in{padding-block:clamp(44px,6vw,80px);display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.end .btn{width:auto;background:#1c0a02;color:#fff;padding:18px 28px}
+footer{background:var(--pine2);color:#a9bdb9;font-size:14px}footer .in{padding-block:28px 96px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.stick{display:none}
+@media(min-width:881px){.hero h1{font-size:clamp(46px,4.9vw,72px)}form{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:0 40px;align-items:center;padding:24px 30px}form h2{align-self:end}.bar{margin:10px 0 0;align-self:start}#step{grid-column:2;grid-row:1/3}.opts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.fl{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:12px;align-items:end}.fl label{margin:0}.fl .btn{width:auto;padding:15px 22px}.fine{margin-top:8px}}
+@media(max-width:880px){.hero h1{max-width:none}.logo{font-size:19px;white-space:nowrap}.logo svg{width:28px}.call{padding:9px 11px;font-size:15px}.hero .in,.dmg .in,.cost .in{grid-template-columns:minmax(0,1fr)}.hero .in{padding-top:104px;gap:26px}.steps ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}.hero::after{background:linear-gradient(rgba(8,26,23,.62),rgba(8,26,23,.72))}
+.stick{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;background:#fff;padding:10px 12px calc(10px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 -6px 24px rgba(0,0,0,.16);transform:translateY(110%);transition:transform .25s}.stick.on{transform:none}.stick .btn{padding:14px 8px;font-size:16px}.stick .btn+.btn{background:var(--pine);color:#fff}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="cc">Portfolio concept by <a href="../../pages.html">Marina Scheffer</a>. Tarn Roofing is a fictional company.</div>
+<div style="position:relative">
+<header class="top"><div class="in"><div class="logo"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M1 17 17 2l16 15h-7L17 9 8 17z" fill="#ff6b2c"/><path d="M8 24 17 16l9 8z" fill="#fff"/></svg>Tarn Roofing</div><a class="call" href="tel:+13035550142">(303) 555-0142</a></div></header>
+<section class="hero"><img src="img/crew.jpg" alt="Two roofers laying new shingles on a family home" fetchpriority="high">
+<div class="in"><div><h1>Hail last night? We'll be on your roof this week.</h1><p class="lead">A free inspection with photos of every problem we find, so you know if you need a repair, a new roof or nothing at all.</p>
+<ul class="facts"><li>Photos the same day</li><li>Written price before any work</li><li>Denver metro area</li></ul></div>
+<form id="f" novalidate><h2>Book a free inspection</h2><div class="bar"><i id="bar"></i></div><div id="step" aria-live="polite"></div></form>
+</div></section></div>
+
+<section class="dmg"><div class="in"><div class="pin"><img src="img/hail.jpg" alt="Shingles with hail bruises and missing granules" loading="lazy"></div>
+<div><h2>What hail damage looks like up close</h2><ul>
+<li><b>Dark round bruises</b>Hail knocks the granules off and leaves the asphalt bare.</li>
+<li><b>Granules in the gutter</b>A handful after a storm is a good reason to have someone look.</li>
+<li><b>Lifted or creased shingles</b>Wind gets under the edge and water follows it.</li></ul></div></div></section>
+
+<section class="steps"><div class="in"><h2>From your call to a dry house</h2><ol>
+<li><b>Inspection</b>About 45 minutes. You don't need to be home.</li>
+<li><b>Photo report</b>Every slope, marked up, in your inbox that day.</li>
+<li><b>Written price</b>Repair and replacement side by side.</li>
+<li><b>Roof day</b>Most homes take one to two days, cleanup included.</li></ol></div></section>
+
+<section class="done"><img src="img/home.jpg" alt="Craftsman home with a finished charcoal shingle roof" loading="lazy"></section>
+
+<section class="cost"><div class="in"><div><h2>Before you book</h2><p>The questions homeowners ask on the first call.</p></div><div>
+<details open><summary>Is the inspection really free?</summary><p>Yes. If the roof is fine we tell you so and send the photos for your records.</p></details>
+<details><summary>Will you deal with my insurance company?</summary><p>We send you the photo report and the written price, and meet the adjuster on the roof if you ask us to. The claim itself is yours to file.</p></details>
+<details><summary>What if it only needs a repair?</summary><p>Then that's what we quote. The report shows both prices when both make sense.</p></details>
+<details><summary>How soon can you come?</summary><p>Within the week in most of the metro area. Active leaks go first.</p></details></div></div></section>
+
+<section class="end"><div class="in"><h2>Water coming in now?<br>Call us first.</h2><a class="btn" href="tel:+13035550142">Call (303) 555-0142</a></div></section>
+<footer><div class="in"><span>Tarn Roofing, Denver, Colorado (sample details)</span><span>Design, copy and build: Marina Scheffer</span></div></footer>
+<div class="stick" id="stick"><a class="btn" href="#f">Free inspection</a><a class="btn" href="tel:+13035550142">Call now</a></div>
+<script>{
+const box=document.getElementById('step'),bar=document.getElementById('bar'),a={};
+const Q=[['why','What happened?',['Hail or wind storm','It\'s leaking','The roof is old','I\'m not sure yet']],['when','When should we come?',['As soon as possible','This week','In the next month']]];
+function show(n,move){bar.style.width=(n+1)*33.4+'%';
+ if(n<2){const[k,t,o]=Q[n];box.innerHTML='<fieldset><legend tabindex="-1">'+t+'</legend><div class="opts">'+o.map(x=>'<button type="button">'+x+'</button>').join('')+'</div></fieldset>'+(n?'<button type="button" class="back">Back</button>':'<p class="fine">Three quick questions, under a minute.</p>');
+  box.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{a[k]=b.textContent;show(n+1,1)})}
+ else box.innerHTML='<fieldset><legend tabindex="-1">Where\'s the roof?</legend><div class="fl"><label>ZIP code<input id="zip" inputmode="numeric" maxlength="5" autocomplete="postal-code"></label><label>Phone number<input id="ph" type="tel" autocomplete="tel"></label><button class="btn">Get my inspection time</button></div><p class="fine" id="msg" role="status">We call once to agree on a time.</p></fieldset><button type="button" class="back">Back</button>';
+ const bk=box.querySelector('.back');if(bk)bk.onclick=()=>show(n-1,1);
+ if(move)box.querySelector('legend').focus({preventScroll:true})}
+document.getElementById('f').onsubmit=e=>{e.preventDefault();const z=document.getElementById('zip'),p=document.getElementById('ph');if(!z)return;const m=document.getElementById('msg');
+ if(!/^\d{5}$/.test(z.value)){m.textContent='Please enter a 5-digit ZIP code.';z.focus();return}
+ if(p.value.replace(/\D/g,'').length<10){m.textContent='Please enter a phone number with area code.';p.focus();return}
+ bar.style.width='100%';box.innerHTML='<legend style="font-size:22px;margin-bottom:4px">You\'re on the list.</legend><p>'+a.why+', '+a.when.toLowerCase()+'. On a live site this lead goes to the CRM and the crew gets a text.</p><p class="fine">This is a concept page, so nothing was sent or saved.</p>'};
+show(0);
+{const u=()=>{const r=document.getElementById('f').getBoundingClientRect();document.getElementById('stick').classList.toggle('on',r.bottom<0)};addEventListener('scroll',u,{passive:true});u()}
+}</script></body></html>

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solenne Skin Studio: book a first visit</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Landing page concept for a med spa: pick a concern, see the treatment and price, choose a time.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--clay:#c98b7a;--blush:#f0d5cb;--wine:#4a1524;--wine2:#360d19;--ink:#35131c;--mute:#7b565c;--white:#fffafa}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.6 Figtree,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}
+h1,h2,h3{font-family:Gloock,Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance}
+h2{font-size:clamp(34px,4.8vw,60px)}
+.in{max-width:1220px;margin:auto;padding-inline:max(20px,4vw)}
+.cc{background:var(--wine2);color:#e6c8cb;font-size:13px;text-align:center;padding:7px 12px}.cc a{color:#fff}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:18px}
+header{background:var(--blush)}
+.logo{font-family:Gloock,Georgia,serif;font-size:27px;color:var(--wine)}
+nav{display:flex;gap:26px;align-items:center}nav a{color:var(--ink);text-decoration:none;font-weight:500}
+.btn{display:inline-block;background:var(--wine);color:#fff!important;text-decoration:none;font:600 17px Figtree,Arial;border:0;border-radius:999px;padding:16px 30px;cursor:pointer;text-align:center}
+.btn:hover{background:#6a2236}.btn[disabled]{opacity:.45;cursor:default}
+.hero{background:var(--blush)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,80px);align-items:end}
+.hero .t{padding-block:clamp(28px,6vw,96px)}
+h1{font-size:clamp(46px,7.4vw,98px);color:var(--wine)}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:36ch;margin:22px 0 30px}
+.hero small{display:block;margin-top:16px;color:var(--mute);font-size:15px}
+.hero img{width:100%;height:clamp(420px,58vw,760px);object-fit:cover;object-position:50% 20%;border-radius:999px 999px 0 0}
+.book{background:var(--wine);color:#fff}
+.book .in{padding-block:clamp(56px,8vw,112px)}
+.pick{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:36px;align-items:start}
+.tabs{display:grid}
+.tabs button{all:unset;box-sizing:border-box;cursor:pointer;font-family:Gloock,Georgia,serif;font-size:clamp(24px,3vw,38px);line-height:1.15;padding:16px 0;border-top:1px solid #87505f;color:#d3a3ae}
+.tabs button:last-child{border-bottom:1px solid #87505f}
+.tabs button[aria-pressed=true]{color:#fff;padding-left:18px;border-left:6px solid var(--clay)}
+.card{background:var(--white);color:var(--ink);border-radius:26px;padding:clamp(22px,3vw,38px)}
+.card h3{font-size:32px;color:var(--wine)}.card p{margin-top:10px}
+.row{display:flex;gap:28px;margin:20px 0 22px;flex-wrap:wrap}.row dt{color:var(--mute);font-size:15px}.row dd{font-weight:700;font-size:21px}
+.lab{font-weight:600;margin-bottom:10px}
+.slots{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.slots button{font:600 16px Figtree,Arial;border:1.5px solid #dcb9b3;background:#fff;color:var(--ink);border-radius:999px;padding:11px 17px;min-height:44px;cursor:pointer}
+.slots button[aria-pressed=true]{background:var(--clay);border-color:var(--clay);color:#2b0a13}
+.card .btn{width:100%}.fine{font-size:14.5px;color:var(--mute)}
+:focus-visible{outline:3px solid #2d7ff0!important;outline-offset:3px}
+.visit .in{padding-block:clamp(60px,9vw,130px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.visit img{border-radius:26px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.visit ul{list-style:none;margin-top:28px;display:grid;gap:18px}.visit li b{display:block;font-size:19px}.visit li{color:var(--mute)}.visit li b{color:var(--ink)}
+.room{position:relative;color:#fff}.room img{width:100%;height:clamp(420px,52vw,680px);object-fit:cover}
+.room::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(54,13,25,.82))}
+.room .in{position:absolute;z-index:2;inset:auto 0 0;padding-block:clamp(24px,4vw,56px)}
+.room p{max-width:46ch;margin-top:12px}
+.end{background:var(--clay);color:var(--wine2)}.end .in{padding-block:clamp(52px,7vw,96px);display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
+footer{background:var(--wine2);color:#d8b1b9;font-size:14.5px}footer .in{padding-block:26px 90px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+.stick{display:none}
+@media(max-width:820px){nav a:not(.btn){display:none}nav .btn{padding:11px 18px;font-size:15px}.hero .in,.pick,.visit .in{grid-template-columns:minmax(0,1fr)}.hero .t{padding-bottom:0}.hero img{height:auto;aspect-ratio:4/5}
+.stick{display:block;position:fixed;inset:auto 0 0;background:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom));z-index:9;box-shadow:0 -6px 24px rgba(54,13,25,.18);transform:translateY(110%);transition:transform .25s}.stick.on{transform:none}.stick .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<div class="cc">Portfolio concept by <a href="../../pages.html">Marina Scheffer</a>. Solenne is a fictional studio.</div>
+<header><div class="in"><div class="logo">Solenne</div><nav><a href="#visit">First visit</a><a href="#book">Treatments and prices</a><a class="btn" href="#book">Book</a></nav></div></header>
+<section class="hero"><div class="in"><div class="t"><h1>Skin care that still looks like you</h1><p>Tell us what's bothering you, see what we'd suggest and what it costs, and pick a time. It takes about a minute.</p><a class="btn" href="#book">See treatments and prices</a><small>The $60 consultation comes off your first treatment.</small></div><img src="img/face.jpg" alt="Woman in her forties with natural, freckled skin" fetchpriority="high"></div></section>
+
+<section class="book" id="book"><div class="in"><h2>What would you like to work on?</h2><div class="pick"><div class="tabs" id="tabs" role="group" aria-label="Skin concern"></div><div class="card" id="card" aria-live="polite"></div></div></div></section>
+
+<section class="visit" id="visit"><div class="in"><img src="img/mask.jpg" alt="Therapist applying a gel mask with a brush" loading="lazy"><div><h2>Your first visit</h2><ul>
+<li><b>We look before we suggest</b>A nurse checks your skin under proper light and asks what you use at home.</li>
+<li><b>You get the plan in writing</b>Each step has a price next to it, and "nothing for now" is a possible answer.</li>
+<li><b>You decide at home if you prefer</b>The plan stays valid for 60 days.</li></ul></div></div></section>
+
+<section class="room"><img src="img/room.jpg" alt="Treatment room with clay walls and linen bed" loading="lazy"><div class="in"><h2>One client per hour</h2><p>We leave time between appointments, so you're seen at the time you booked.</p></div></section>
+<section class="end"><div class="in"><h2>Ready when you are</h2><a class="btn" href="#book">Choose a time</a></div></section>
+<footer><div class="in"><span>Solenne Skin Studio (sample details). Results vary, and a consultation comes before any treatment.</span><span>Design, copy and build: Marina Scheffer</span></div></footer>
+<div class="stick" id="stick"><a class="btn" href="#book">See treatments and prices</a></div>
+<script>{
+const T=[['Dull or uneven tone','Light peel','A gentle peel that lifts the top layer of dead skin. You may flake for two or three days.','45 min','$140'],['Fine lines','Collagen microneedling','Tiny needles prompt the skin to make new collagen. Expect redness for a day or two.','60 min','$290'],['Breakouts','Clearing facial','Deep cleaning, extraction and blue light. You can go back to work right after.','50 min','$120'],['Dark spots','Pigment laser','We test a small patch first. Spots darken, then fade over about two weeks.','30 min','$220'],['I\'m not sure','Skin consultation','A nurse looks at your skin and writes you a plan. No treatment that day.','30 min','$60']];
+const tabs=document.getElementById('tabs'),card=document.getElementById('card');
+const days=[];for(let d=new Date(),i=1;days.length<3;i++){const x=new Date(d.getFullYear(),d.getMonth(),d.getDate()+i);if(x.getDay()%6)days.push(x.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}))}
+const S=[days[0]+', 10:30',days[0]+', 3:00',days[1]+', 9:00',days[1]+', 1:30',days[2]+', 5:00'];
+function pick(i){tabs.innerHTML=T.map((t,n)=>'<button type="button" aria-pressed="'+(n===i)+'">'+t[0]+'</button>').join('');
+ tabs.querySelectorAll('button').forEach((b,n)=>b.onclick=()=>{pick(n);tabs.children[n].focus({preventScroll:true})});
+ const t=T[i];let slot='';
+ card.innerHTML='<h3>'+t[1]+'</h3><p>'+t[2]+'</p><dl class="row"><div><dt>Price</dt><dd>'+t[4]+'</dd></div><div><dt>Time</dt><dd>'+t[3]+'</dd></div></dl><div class="lab">Next openings</div><div class="slots">'+S.map(s=>'<button type="button" aria-pressed="false">'+s+'</button>').join('')+'</div><button type="button" class="btn" disabled>Choose a time</button><p class="fine">Free to move or cancel up to 24 hours before.</p>';
+ const go=card.querySelector('.btn');
+ card.querySelectorAll('.slots button').forEach(b=>b.onclick=()=>{card.querySelectorAll('.slots button').forEach(x=>x.setAttribute('aria-pressed',x===b));slot=b.textContent;go.disabled=false;go.textContent='Book '+slot});
+ go.onclick=()=>{card.innerHTML='<h3>'+t[1]+'</h3><p><b>'+slot+'</b>, '+t[3]+', '+t[4]+'.</p><p>On a live site this opens the booking calendar and sends the confirmation text.</p><p class="fine">This is a concept page, so nothing was booked or saved.</p>'}}
+pick(0);
+{const u=()=>{const r=document.getElementById('book').getBoundingClientRect();document.getElementById('stick').classList.toggle('on',scrollY>500&&(r.bottom<0||r.top>innerHeight))};addEventListener('scroll',u,{passive:true});u()}
+}</script></body></html>

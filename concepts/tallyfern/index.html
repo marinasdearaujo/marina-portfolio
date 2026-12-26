@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tallyfern: supplier invoices, checked</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Landing page concept for a B2B SaaS product: a working demo in the hero, a savings calculator and simple pricing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sea:#0a2540;--sea2:#071a2e;--sky:#8fd3ff;--pink:#ff5c8a;--ice:#eaf6ff;--mute:#4d647c;--line:#c9deee}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--sea);font:17px/1.55 "Hanken Grotesk",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+h1,h2{font-weight:300;line-height:1.04;letter-spacing:-.03em;text-wrap:balance}h2{font-size:clamp(34px,4.8vw,62px)}
+.in{max-width:1220px;margin:auto;padding-inline:max(20px,4vw)}
+.cc{background:#000;color:#b9c9d8;font-size:13px;text-align:center;padding:7px 12px}.cc a{color:#fff}
+.hero{background:var(--sea);color:#fff}
+header .in{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:20px}
+.logo{font-weight:700;font-size:22px;letter-spacing:-.02em;display:flex;gap:9px;align-items:center}.logo i{width:20px;height:20px;border-radius:0 100% 0 100%;background:var(--pink)}
+nav{display:flex;gap:28px;align-items:center}nav a{color:#d7e8f5;text-decoration:none;font-weight:500}
+.btn{display:inline-block;background:var(--pink);color:#2b0211!important;font:700 17px "Hanken Grotesk",Arial;text-decoration:none;border:0;border-radius:8px;padding:15px 24px;cursor:pointer;text-align:center}.btn:hover{background:#ff7da2}
+nav .btn{padding:10px 16px;font-size:15.5px}
+.hero .t{padding-block:clamp(36px,6vw,84px) clamp(28px,4vw,52px);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,5vw,72px);align-items:end}
+h1{font-size:clamp(44px,7.3vw,100px)}
+.hero .t p{color:#cfe3f2;font-size:clamp(18px,1.6vw,21px);margin-bottom:22px}.hero .t small{display:block;color:#a4bfd4;font-size:15px;margin-top:12px}
+.app{background:#fff;color:var(--sea);border-radius:14px 14px 0 0;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);overflow:hidden}
+.list{background:var(--ice);padding:16px}
+.list h3,.doc h3{font-size:16px;font-weight:700;margin-bottom:10px}
+.list button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;padding:12px 14px;border-radius:9px;margin-bottom:4px}
+.list button span{display:flex;justify-content:space-between;gap:8px;font-weight:600}.list button em{font-style:normal;font-size:14px;color:var(--mute)}
+.list button[aria-pressed=true]{background:#fff;box-shadow:0 2px 10px rgba(10,37,64,.12)}
+.doc{padding:clamp(16px,2.4vw,30px)}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin-bottom:14px}.hd b{font-size:22px;letter-spacing:-.01em}
+.sc{overflow-x:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:16px}
+th{text-align:left;font-weight:500;color:var(--mute);font-size:14px;padding:8px 10px 8px 0}td{padding:12px 10px 12px 0;border-top:1px solid var(--line)}th:not(:first-child),td:not(:first-child){text-align:right}
+tr.bad td{background:#ffe9f0;font-weight:650}tr.bad td:first-child{box-shadow:inset 4px 0 var(--pink);padding-left:12px}
+.act{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center;justify-content:space-between;margin-top:18px}.act p{max-width:44ch}.act .btn{background:var(--sea);color:#fff!important;padding:12px 18px;font-size:16px}
+:focus-visible{outline:3px solid #2d7ff0!important;outline-offset:2px}
+.night{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--ice)}
+.night img{width:100%;height:100%;min-height:360px;object-fit:cover}
+.night div{padding:clamp(40px,7vw,110px) max(20px,5vw);align-self:center}.night p{margin-top:20px;max-width:44ch;font-size:19px}
+.flow .in{padding-block:clamp(56px,8vw,116px)}
+.flow ul{list-style:none;margin-top:36px}.flow li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px 40px;border-top:1px solid var(--sea);padding:24px 0}.flow li b{font-weight:300;font-size:clamp(26px,3vw,38px);letter-spacing:-.02em;line-height:1.1}.flow li span{color:var(--mute);max-width:52ch}
+.calc{background:var(--sky)}.calc .in{padding-block:clamp(56px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.calc label{display:block;font-weight:600;margin-top:26px}.calc label span{display:flex;justify-content:space-between;gap:12px}
+input[type=range]{width:100%;accent-color:var(--sea);height:34px}
+.out{background:var(--sea);color:#fff;border-radius:16px;padding:clamp(24px,3.4vw,44px)}.out strong{display:block;font-weight:300;font-size:clamp(56px,8vw,108px);letter-spacing:-.04em;line-height:1}.out p{margin-top:12px;color:#cfe3f2}.out .btn{margin-top:22px}
+.price .in{padding-block:clamp(56px,8vw,112px)}
+.pl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:36px;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.pl div{padding:clamp(20px,2.6vw,34px)}.pl div+div{border-left:1px solid var(--line)}.pl .on{background:var(--sea);color:#fff}
+.pl h3{font-size:19px}.pl b{display:block;font-weight:300;font-size:46px;letter-spacing:-.03em;margin:10px 0 4px}.pl p{color:var(--mute);min-height:3.2em}.pl .on p{color:#cfe3f2}.pl a{display:inline-block;margin-top:16px;font-weight:700;color:inherit;text-underline-offset:4px}
+.end{background:var(--sea2);color:#fff}.end .in{padding-block:clamp(56px,8vw,110px)}
+form{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px;max-width:560px}form input{flex:1 1 240px;font:17px "Hanken Grotesk",Arial;padding:15px;border:0;border-radius:8px}
+#msg{margin-top:12px;color:#a4bfd4;min-height:1.6em}
+footer{background:var(--sea2);color:#8ba5ba;font-size:14.5px;border-top:1px solid #1c3b57}footer .in{padding-block:26px;display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}
+@media(max-width:860px){nav a:not(.btn){display:none}.hero .t,.night,.calc .in,.flow li,.pl{grid-template-columns:minmax(0,1fr)}.pl div+div{border-left:0;border-top:1px solid var(--line)}.pl p{min-height:0}
+.app{grid-template-columns:minmax(0,1fr)}.list{display:flex;gap:6px;overflow-x:auto;padding:12px}.list h3{display:none}.list button{flex:0 0 172px;margin:0}table{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="cc">Portfolio concept by <a href="../../pages.html">Marina Scheffer</a>. Tallyfern is a fictional product.</div>
+<div class="hero"><header><div class="in"><div class="logo"><i></i>Tallyfern</div><nav><a href="#how">How it works</a><a href="#calc">Savings</a><a href="#price">Pricing</a><a class="btn" href="#start">Start free</a></nav></div></header>
+<div class="in"><div class="t"><h1>Catch the overcharge before you pay it</h1><div><p>Tallyfern reads every supplier invoice, compares it with the price you agreed, and shows you the lines that don't match.</p><a class="btn" href="#start">Check 10 invoices free</a><small>No card needed. Works with a photo or a PDF.</small></div></div>
+<div class="app"><div class="list"><h3>This week's invoices</h3><div id="list" style="display:contents"></div></div><div class="doc" id="doc" aria-live="polite"></div></div></div></div>
+
+<section class="night"><img src="img/owner.jpg" alt="Restaurant owner sorting paper invoices after closing" loading="lazy"><div><h2>Nobody checks line 14 at midnight</h2><p>Prices change a few cents at a time, and invoices usually get paid on the total. We built Tallyfern for the person who does this after closing.</p></div></section>
+
+<section class="flow" id="how"><div class="in"><h2>How it works</h2><ul>
+<li><b>Send the invoice</b><span>Forward the email or take a photo at the back door. Each supplier gets its own folder on its own.</span></li>
+<li><b>See what changed</b><span>Every line is compared with your price list and the last delivery. Lines that match stay out of your way.</span></li>
+<li><b>Ask for the credit</b><span>One tap writes the email to your supplier, with the line, the agreed price and the difference.</span></li></ul></div></section>
+
+<section class="calc" id="calc"><div class="in"><div><h2>What could it be costing you?</h2>
+<label for="sp"><span>Supplier spend per month <output id="spo"></output></span></label><input type="range" id="sp" min="5000" max="150000" step="5000" value="40000">
+<label for="er"><span>Share billed above the agreed price <output id="ero"></output></span></label><input type="range" id="er" min="0.5" max="4" step="0.5" value="1.5"></div>
+<div class="out"><span>Overcharges in a year</span><strong id="res"></strong><p id="net"></p><a class="btn" href="#start">Check 10 invoices free</a></div></div></section>
+
+<section class="price" id="price"><div class="in"><h2>Pricing</h2><div class="pl">
+<div><h3>One kitchen</h3><b>$79</b><p>a month, up to 150 invoices</p><a href="#start">Start free</a></div>
+<div class="on"><h3>Small group</h3><b>$189</b><p>a month, up to 5 locations and 600 invoices</p><a href="#start">Start free</a></div>
+<div><h3>Larger group</h3><b>Let's talk</b><p>More locations, or your own accounting system</p><a href="#start">Book a call</a></div></div></div></section>
+
+<section class="end" id="start"><div class="in"><h2>Send us last week's invoices</h2><form id="f" novalidate><input id="em" type="email" autocomplete="email" placeholder="Work email" aria-label="Work email"><button class="btn">Start free</button></form><p id="msg" role="status">Your first 10 invoices are free.</p></div></section>
+<footer><div class="in"><span>Tallyfern (sample product, sample prices)</span><span>Design, copy and build: Marina Scheffer</span></div></footer>
+<script>{
+const $=i=>document.getElementById(i),m=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2}),w=n=>'$'+Math.round(n).toLocaleString('en-US');
+const I=[['Harbor Produce',[['Roma tomatoes, 25 lb',6,24.5,27.9],['Yellow onions, 50 lb',3,21,21],['Romaine, 24 ct',4,32,32],['Lemons, 140 ct',2,38,41.5]]],['Bellwood Dairy',[['Heavy cream, 1 qt',24,4.1,4.1],['Butter, 36 lb case',2,118,126],['Mozzarella, 5 lb',8,17.25,17.25]]],['Northside Meats',[['Chicken thighs, 40 lb',3,72,72],['Ground beef, 10 lb',6,41,41],['Pork shoulder, 1 case',2,96,96]]]];
+const diff=v=>v[1].reduce((s,l)=>s+l[1]*(l[3]-l[2]),0),tot=v=>v[1].reduce((s,l)=>s+l[1]*l[3],0);
+function show(i){$('list').innerHTML=I.map((v,n)=>'<button type="button" aria-pressed="'+(n===i)+'"><span>'+v[0]+'</span><em>'+(diff(v)?m(diff(v))+' over':'All lines match')+'</em></button>').join('');
+ [...$('list').children].forEach((b,n)=>b.onclick=()=>{show(n);$('list').children[n].focus({preventScroll:true})});
+ const v=I[i],d=diff(v);
+ $('doc').innerHTML='<div class="hd"><b>'+v[0]+'</b><span>Invoice total '+m(tot(v))+'</span></div><div class="sc"><table><thead><tr><th>Item</th><th>Qty</th><th>Agreed</th><th>Billed</th></tr></thead><tbody>'+v[1].map(l=>'<tr'+(l[3]>l[2]?' class="bad"':'')+'><td>'+l[0]+'</td><td>'+l[1]+'</td><td>'+m(l[2])+'</td><td>'+m(l[3])+'</td></tr>').join('')+'</tbody></table></div><div class="act"><p id="say">'+(d?'You were billed <b>'+m(d)+'</b> above the agreed price.':'Every line matches your price list. Ready to pay.')+'</p>'+(d?'<button type="button" class="btn">Write the credit request</button>':'')+'</div>';
+ const b=$('doc').querySelector('.btn');if(b)b.onclick=()=>{$('say').innerHTML='"Hi, we were billed above our agreed price on '+v[1].filter(l=>l[3]>l[2]).map(l=>l[0].split(',')[0].toLowerCase()).join(' and ')+'. Could you send a credit for '+m(d)+'?"';b.remove()}}
+function calc(){const s=+$('sp').value,e=+$('er').value,y=s*12*e/100;$('spo').textContent=w(s);$('ero').textContent=e+'%';$('res').textContent=w(y);$('net').textContent='The One kitchen plan costs '+w(79*12)+' a year.'}
+$('sp').oninput=$('er').oninput=calc;
+$('f').onsubmit=e=>{e.preventDefault();$('msg').textContent=/^\S+@\S+\.\S+$/.test($('em').value)?'This is a concept page, so nothing was sent. On a live site, this starts the trial and the welcome emails.':'Please enter a valid email.'};
+show(0);calc();
+}</script></body></html>
