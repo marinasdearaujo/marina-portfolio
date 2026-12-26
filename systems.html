@@ -28,6 +28,9 @@
   .strip{background:var(--orange);color:#fff}
   .strip .wrap{display:flex;gap:14px 34px;flex-wrap:wrap;justify-content:center;padding:16px 22px;font-size:14px;font-weight:600}
   .strip b{font-size:16px}
+  .ind{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px;margin-top:26px}.ind a{text-decoration:none;color:var(--txt);min-width:0}.ind img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;border:1px solid var(--line)}.ind a:hover img{border-color:var(--orange)}.ind b{display:block;font-size:19px;color:#fff;margin-top:12px;line-height:1.25}.ind span{display:block;font-size:15.5px;color:#b9c5da;margin-top:3px}
+  @media(max-width:760px){.ind{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}.ind b{font-size:16.5px}.ind span{font-size:14.5px}}
+  #industry{scroll-margin-top:60px}
   nav.jump{position:sticky;top:0;z-index:50;background:rgba(10,17,34,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   nav.jump .wrap{display:flex;gap:6px;overflow-x:auto;padding:10px 22px;scrollbar-width:none}
   nav.jump a{flex:0 0 auto;font-size:13px;font-weight:700;text-decoration:none;color:#dfe6f1;padding:7px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.16)}
@@ -142,6 +145,7 @@
     <p>I plan the whole acquisition funnel and run every stage of it except social media content: paid ads, landing pages, email flows, the automations between your tools, and the dashboards that show where it leaks. Every week you get a short written note on what changed, what to fix first and the numbers that pay the bills: <b>cost per lead, show-up rate, cost per buyer, revenue</b>.</p>
     <div class="contact">
       <a class="p" href="mailto:marinasdearaujo@gmail.com">Email me</a>
+      <a class="s" href="pages.html">Landing pages and websites</a>
       <a class="s" href="https://www.linkedin.com/in/marinascheffer/">LinkedIn</a>
       <a class="s" href="Marina-Scheffer-CV.pdf">Résumé</a>
     </div>
@@ -157,10 +161,23 @@
 </div></div>
 
 <nav class="jump"><div class="wrap">
-  <a href="#ads">Paid ads</a><a href="#funnel">Flows</a><a href="#email">Email</a><a href="#pages">Landing pages</a><a href="#reporting">Data &amp; weekly notes</a><a href="#method">Testing</a><a href="#web">Websites</a><a href="#before">Earlier work</a><a href="#how">How I work</a>
+  <a href="#industry">Pages by industry</a><a href="#ads">Paid ads</a><a href="#funnel">Flows</a><a href="#email">Email</a><a href="#pages">Landing pages</a><a href="#reporting">Data &amp; weekly notes</a><a href="#method">Testing</a><a href="#web">Websites</a><a href="#before">Earlier work</a><a href="#how">How I work</a>
 </div></nav>
 
 <main class="wrap">
+
+<section id="industry">
+  <div class="lab"><h2>Landing pages by industry</h2></div>
+  <p class="sub">Written, designed and built by me. These are working concept pages for fictional brands, so open one and try the form. <a class="live" href="pages.html">See them with my client pages</a></p>
+  <div class="ind">
+    <a href="concepts/tarn/index.html"><img src="img/pg-tarn-d.jpg" alt="Home services landing page concept"><b>Home services</b><span>A three-step inspection form, with the call button always on screen.</span></a>
+    <a href="concepts/solenne/index.html"><img src="img/pg-solenne-d.jpg" alt="Med spa landing page concept"><b>Med spa</b><span>Pick a concern, see the price, choose a time.</span></a>
+    <a href="concepts/full-calendar/index.html"><img src="img/pg-full-calendar-d.jpg" alt="Coaching and webinars landing page concept"><b>Coaching and webinars</b><span>Webinar sign-up, then three questions before a call.</span></a>
+    <a href="concepts/tallyfern/index.html"><img src="img/pg-tallyfern-d.jpg" alt="B2B software landing page concept"><b>B2B software</b><span>The product works in the first screen.</span></a>
+    <a href="concepts/rufflet/index.html"><img src="img/pg-rufflet-d.jpg" alt="E-commerce landing page concept"><b>E-commerce</b><span>Bundles priced by day and by dog size.</span></a>
+    <a href="concepts/fernway/index.html"><img src="img/pg-fernway-d.jpg" alt="Mortgage and real estate landing page concept"><b>Mortgage and real estate</b><span>A home price calculator that leads into pre-approval.</span></a>
+  </div>
+</section>
 
 <section id="ads">
   <div class="lab"><span class="n">01</span><h2>Paid ads that end in a sale or a lead you can call</h2></div>
@@ -363,29 +380,6 @@
     <a class="frame" href="img/sys-lp-eclaire-analysis.jpg"><img src="img/sys-lp-eclaire-analysis.jpg" alt="Free skin analysis page: photo guidelines, how it works and the skincare line" loading="lazy"><span class="cap">The skin analysis page, translated</span></a>
   </div>
 
-  <div class="sublab" style="margin:34px 0 6px;font-weight:700">Pages by industry</div>
-  <p class="sub" style="margin-bottom:18px">Working concept pages for fictional brands. The forms and calculators run, so try them. <a class="live" href="pages.html">See them all with client pages</a></p>
-  <div class="row row3">
-    <a class="frame card" href="concepts/tarn/index.html"><img src="img/pg-tarn-d.jpg" alt="Home services landing page concept" loading="lazy"></a>
-    <a class="frame card" href="concepts/solenne/index.html"><img src="img/pg-solenne-d.jpg" alt="Med spa landing page concept" loading="lazy"></a>
-    <a class="frame card" href="concepts/full-calendar/index.html"><img src="img/pg-full-calendar-d.jpg" alt="Coaching and webinars landing page concept" loading="lazy"></a>
-  </div>
-  <div class="row row3" style="margin:4px 0 26px">
-    <div class="card"><div class="t">Home services</div><div class="d">A three-step inspection form with the call button always on screen. <a class="live" href="concepts/tarn/index.html">Open it</a></div></div>
-    <div class="card"><div class="t">Med spa</div><div class="d">Pick a concern, see the price, choose a time. <a class="live" href="concepts/solenne/index.html">Open it</a></div></div>
-    <div class="card"><div class="t">Coaching and webinars</div><div class="d">Webinar sign-up, then three questions before a call. <a class="live" href="concepts/full-calendar/index.html">Open it</a></div></div>
-  </div>
-  <div class="row row3">
-    <a class="frame card" href="concepts/tallyfern/index.html"><img src="img/pg-tallyfern-d.jpg" alt="B2B software landing page concept" loading="lazy"></a>
-    <a class="frame card" href="concepts/rufflet/index.html"><img src="img/pg-rufflet-d.jpg" alt="E-commerce landing page concept" loading="lazy"></a>
-    <a class="frame card" href="concepts/fernway/index.html"><img src="img/pg-fernway-d.jpg" alt="Mortgage and real estate landing page concept" loading="lazy"></a>
-  </div>
-  <div class="row row3" style="margin:4px 0 26px">
-    <div class="card"><div class="t">B2B software</div><div class="d">The product works in the first screen. <a class="live" href="concepts/tallyfern/index.html">Open it</a></div></div>
-    <div class="card"><div class="t">E-commerce</div><div class="d">Bundles priced by day and by dog size. <a class="live" href="concepts/rufflet/index.html">Open it</a></div></div>
-    <div class="card"><div class="t">Mortgage and real estate</div><div class="d">A home price calculator that leads into pre-approval. <a class="live" href="concepts/fernway/index.html">Open it</a></div></div>
-  </div>
-
   <div class="sublab" style="margin:34px 0 6px;font-weight:700">DTC pages, built mobile first</div>
   <p class="sub" style="margin-bottom:18px">Concept builds for three fictional brands, one format each. The call to action sits on the first phone screen and stays pinned as you scroll, with one promise per page and nothing that competes with the button. Copy, design and build by me. Open them on your phone, that's where ad traffic lands.</p>
   <div class="row row3">
@@ -460,7 +454,7 @@
 
 <section id="web">
   <div class="lab"><span class="n">07</span><h2>Websites</h2></div>
-  <p class="sub">Written and built by me, from the first page to the domain.</p>
+  <p class="sub">Written and built by me, from the first page to the domain. <a class="live" href="#industry">See the landing pages by industry</a></p>
 
   <div class="row row3" style="margin-bottom:14px">
     <a class="frame card" href="img/sys-site-alb-home.jpg"><img src="img/sys-site-alb-home.jpg" alt="Amazon Lure Box home page" loading="lazy"><span class="cap">Live · amazonlurebox.com.br</span></a>
